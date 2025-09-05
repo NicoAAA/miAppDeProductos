@@ -1,0 +1,1 @@
+const AI_API_URL = 'http://10.192.199.102:8000/api/v1/classify/';
